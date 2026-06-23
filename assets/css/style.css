@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #0f0f0f;
+}
+
+.main-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1024;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background-color: #0f0f0f;
+    color: white;
+}
+
+.left-section, .middle-section, .right-section {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    align-items: center;
+    padding-bottom: 3px;
+    margin-right: 15px;
+}
+
+.yt-logo{
+    width: 35px;
+    object-fit: cover;
+    margin-right: 5px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+}
+
+.country-code {
+    font-size: 10px;
+    color: #aaaaaa;
+    margin-left: 2px;
+}
+
+.middle-section {
+    margin: 0 40px;
+    display: flex;
+}
+
+.search-box {
+    width: 640px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid #303030;
+    background-color: #121212;
+    color: white;
+    font-size: 16px;
+}
+
+.search-input:focus {
+    outline: none;
+    border: 1px solid #1c62b9;
+}
+
+.mic-btn {
+    background-color: #222222;
+    border: none;
+    color: white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.mic-btn:hover {
+    background-color: #303030;
+}
+
+.icon-btn, .profile-btn {
+    background-color: #222222;
+    border: none;
+    color: white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-btn:hover, .profile-btn:hover {
+    background-color: #303030;
+}
+/* end menu navbar  */
+
+/* section video & playlist  */
+.main-container {
+    width: 1500px;
+    margin: 0 auto;
+    display: flex;
+    padding: 24px 60px;
+    gap: 24px;
+    background-color: #0f0f0f;
+    color: white;
+    height: 100%;
+}
+
+.video-section {    
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.video-player {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.video-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #555;
+    font-size: 24px;
+}
+
+.video-title {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.playlist-section {
+    background-color: #212121;
+    border: 1px solid #3d3d3d;
+    border-radius: 12px;
+    height: 550px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+.playlist-header {
+    padding: 16px;
+    border-bottom: 1px solid #3d3d3d;
+}
+
+.playlist-header h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.playlist-header p {
+    font-size: 12px;
+    color: #aaaaaa;
+}
+
+.playlist-items {
+    padding: 10px 0;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.playlist-items::-webkit-scrollbar {
+    width: 8px;
+}
+
+.playlist-items::-webkit-scrollbar-thumb {
+    background: #717171; 
+    border-radius: 10px;
+}
+
+.item {
+    display: flex;
+    gap: 10px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.item:hover {
+    background-color: #383838;
+}
+
+.thumbnail-placeholder {
+    width: 170px;
+    height: 100px;
+    background-color: #333;
+    border-radius: 8px;
+    flex-shrink: 0;
+    background-image: url(../image/thumbnail.jpeg);
+    background-size: cover;
+}
+
+.item-info {
+    display: inline-block;
+    justify-content: center;
+}
+
+.item-info h4 {
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 4px;
+    line-height: 1.2;
+}
+
+.item-info p {
+    font-size: 12px;
+    color: #aaaaaa;
+}
+/* end section video & playlist */
+
+
+/* start map  */
+.map-container {
+    width: 1380px;
+    margin: 20px auto;
+    border-radius: 12px; 
+    overflow: hidden; 
+    border: 1px solid #3d3d3d;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 600px;
+    border: none;
+    display: block;
+}
+
+.footer {
+    width: 100%;
+    text-align: center; 
+    padding: 20px 0; 
+    background-color: #212121; 
+    color: #aaaaaa; 
+    font-size: 14px;
+    border-top: 1px solid #3d3d3d;
+    margin-top: 40px; 
+}
+/* end map */

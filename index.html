@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+
+</head>
+
+<body>
+
+  <section class="main-navbar">
+    <nav class="navbar">
+      <div class="left-section">
+        <button class="menu-btn">☰</button>
+        <div class="logo">
+          <img class="yt-logo" src="assets/image/Youtube_logo.png" alt="">
+          YouTube <span class="country-code">KH</span>
+        </div>
+      </div>
+
+      <div class="middle-section">
+        <div class="search-box">
+          <input type="text" class="search-input" placeholder="Search">
+        </div>
+        <button class="mic-btn"><i class="fa-solid fa-microphone"></i></button>
+      </div>
+
+      <div class="right-section">
+        <button class="icon-btn"><i class="fa-solid fa-video"></i></button>
+        <button class="icon-btn"><i class="fa-solid fa-bell"></i></button>
+        <button class="profile-btn"><i class="fa-solid fa-user"></i></button>
+      </div>
+    </nav>
+  </section>
+
+  <section class="content">
+    <div class="main-container">
+      <div class="video-section">
+        <div class="video-player">
+          <div id="player" data-plyr-provider="youtube" data-plyr-embed-id="ii2V7URfRWA"></div>
+        </div>
+        <h2 class="video-title">HTML, CSS, Bootstrap ...</h2>
+      </div>
+
+      <div class="playlist-section">
+        <div class="playlist-header">
+          <h3>Mix - ជម្រើសបទ speed up</h3>
+          <p>Mixes are playlists Youtube makes for you</p>
+        </div>
+
+        <div class="playlist-items">
+          <div class="item">
+            <div class="thumbnail-placeholder">
+
+            </div>
+            <div class="item-info">
+              <h4>អ្នកក្រោយ | ថុល សុភិទិ | Lip-Sync Version</h4>
+              <p>537K views • 2 weeks ago</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="thumbnail-placeholder"></div>
+            <div class="item-info">
+              <h4>អ្នកក្រោយ | ថុល សុភិទិ | Lip-Sync Version</h4>
+              <p>537K views • 2 weeks ago</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="thumbnail-placeholder"></div>
+            <div class="item-info">
+              <h4>អ្នកក្រោយ | ថុល សុភិទិ | Lip-Sync Version</h4>
+              <p>537K views • 2 weeks ago</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="thumbnail-placeholder"></div>
+            <div class="item-info">
+              <h4>អ្នកក្រោយ | ថុល សុភិទិ | Lip-Sync Version</h4>
+              <p>537K views • 2 weeks ago</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="thumbnail-placeholder"></div>
+            <div class="item-info">
+              <h4>អ្នកក្រោយ | ថុល សុភិទិ | Lip-Sync Version</h4>
+              <p>537K views • 2 weeks ago</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="thumbnail-placeholder"></div>
+            <div class="item-info">
+              <h4>អ្នកក្រោយ | ថុល សុភិទិ | Lip-Sync Version</h4>
+              <p>537K views • 2 weeks ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="map">
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2065.357175079554!2d104.8911600577997!3d11.568661963008108!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTHCsDM0JzA2LjYiTiAxMDTCsDUzJzI2LjUiRQ!5e1!3m2!1sen!2skh!4v1777881598552!5m2!1sen!2skh"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Youtube.com</p>
+  </footer>
+
+  <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+
+</body>
+
+<script>
+  const player = new Plyr('#player');
+</script>
+
+</html>
